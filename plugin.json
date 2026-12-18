@@ -1,0 +1,17 @@
+{
+  "name": "str-crisis-runway-extension-plan",
+  "displayName": "Emergency Burn-Reduction and Runway Extension Playbook (Kế hoạch cắt giảm đốt tiền khẩn cấp và kéo dài Runway khi khủng hoảng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-crisis-runway-extension-plan",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Emergency Burn-Reduction and Runway Extension Playbook | Kế hoạch cắt giảm đốt tiền khẩn cấp và kéo dài Runway khi khủng hoảng - Thực thi kế hoạch 14 ngày cắt giảm chi phí đốt tiền",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-crisis-runway-extension-plan (Kế hoạch cắt giảm đốt tiền khẩn cấp và kéo dài Runway khi khủng hoảng) to my current task",
+    "Validate inputs and checklist for str-crisis-runway-extension-plan"
+  ]
+}
